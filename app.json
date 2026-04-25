@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "greenplatter",
+    "name": "GreenPlatter",
     "slug": "greenplatter",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,17 +10,19 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#2E7D32"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.greenplatter.app"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#2E7D32"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.greenplatter.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
